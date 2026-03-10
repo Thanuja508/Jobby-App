@@ -8,12 +8,12 @@ import ProtectedRoute from './components/ProtectedRoute'
 
 const App = () => (
   <Switch>
-    <Route exact path="/login" component={Login} />
-    <ProtectedRoute exact path="/" component={Home} />
-    <ProtectedRoute exact path="/jobs" component={Jobs} />
-    <ProtectedRoute exact path="/jobs/:id" component={JobItemDetails} />
-    <Route exact path="/not-found" component={NotFound} />
-    <Redirect to="/not-found" />
+    <Route exact path='/login' component={Login} />
+    <ProtectedRoute exact path='/' component={Home} />
+    <ProtectedRoute exact path='/jobs' component={Jobs} />
+    <ProtectedRoute exact path='/jobs/:id' component={JobItemDetails} />
+    <Route exact path='/not-found' component={NotFound} />
+    <Redirect to='/not-found' />
   </Switch>
 )
 
